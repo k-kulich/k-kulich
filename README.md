@@ -65,7 +65,7 @@ __Full-Stack Developer, Wexs (wexs.ru, formerly vexs.ru)__ — project-based
 - __Avito Parser Bot__ — Freelance bot for parsing Avito without the official API; automated data extraction and delivery.  
   [Show more](https://github.com/k-kulich/avito-bot-1.git)
 
-- __Tutor Service__ — In-progress product for tutors: scheduling, payments, materials, and workflow management in one place.
+- [__ktatrina.ru__](https://ktatrina.ru) — Website for dance teacher with schedule, reviews, tariffs and discounts, admin-panel.
 
 ### Systems & Low-Level C++
 
