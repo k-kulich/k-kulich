@@ -12,11 +12,7 @@ I build practical software end-to-end — from web interfaces and REST APIs to d
 
 ## About Me
 
-- Full-time Bachelor’s student at __ITMO University__, Faculty of Applied Informatics, __Mobile and Network Technologies__, expected graduation __2028__.
-- Completed my first year at ITMO’s __Faculty of Information Technologies and Programming__, __Software Engineering__ program.
-- __3+ years__ as a freelance full-stack developer: websites, desktop applications, parsers, utilities, and bots.
-- __4+ years__ as a private tutor in mathematics, programming, and physics: Russian state exam preparation (OGE/EGE), olympiads, general curriculum support, and teaching programming from zero.
-- Currently building my own service for tutors — a single place for scheduling, payments, learning materials, and daily workflow.
+- freelance development since 2024 (bots, parsers, websites, desktop tools) and 4+ years of tutoring mathematics, physics, and programming — teaching experience that shows up in how I write docs and design UX.
 
 I enjoy projects where I can own the full cycle: understand the problem, design the UX, build the backend and frontend, handle data, and ship a working product.
 
@@ -59,43 +55,16 @@ __Full-Stack Developer, Wexs (wexs.ru, formerly vexs.ru)__ — project-based
 
 ### Commercial & Client Work
 
-- __Wexs (wexs.ru)__ — Full-stack development for a business platform: frontend work and CRM functionality in the business workspace.  
-  [Website](https://wexs.ru)
+**Dance Studio Website (ktatrina.ru)** — Multi-page website with admin panel,
+adaptive design, and PostgreSQL backend. Full cycle: Figma UX, React/TypeScript
+frontend, REST API, deployment, SEO setup. Market value ~100K ₽.
+[Website](https://ktatrina.ru)
 
-- __Avito Parser Bot__ — Freelance bot for parsing Avito without the official API; automated data extraction and delivery.  
-  [Show more](https://github.com/k-kulich/avito-bot-1.git)
+**Wexs (wexs.ru)** — Full-stack development for a business platform: frontend
+in React/TypeScript and CRM functionality in the business workspace.
 
-- [__ktatrina.ru__](https://ktatrina.ru) — Website for dance teacher with schedule, reviews, tariffs and discounts, admin-panel.
-
-### Systems & Low-Level C++
-
-- __ArgParser Utility (C++)__ — A C++ command-line argument parsing utility focused on a clean API, validation, and developer ergonomics.  
-  [Show more](./argparser/argparser.md)
-
-- __35-Byte Unsigned Integer (C++)__ — Custom arbitrary-width unsigned integer type with 35-byte storage, arithmetic operations, and memory-layout work.  
-  [Show more](./itmo-endian/itmo-endian.md)
-
-- __Custom float and double (C++)__ — Implemented floating-point types from scratch to explore representation, precision, rounding, and edge cases.  
-  [Show more](./half-precision/precision.md)
-
-### Desktop & Automation
-
-- __EGE-2024 Trainer (Windows)__ — Desktop exam-preparation app built with Python, Qt, and SQL.  
-  [Show more](https://github.com/k-kulich/ege-trainer-2024-kalinin.git)
-
-- __VK & Bitrix24 Parser (Windows)__ — Desktop parser for VK and a Bitrix24-based website using Python, Qt, SQL, requests, and the VK API.  
-  [Show more](https://github.com/k-kulich/anichkov-parser.git)
-
-### Web, Design & Games
-
-- __Mini Video-Call Rooms__ — Test project at ForaSoft: a small website for calls in rooms of up to 4 participants.  
-  [Show more](https://github.com/k-kulich/fora_test_task.git)
-
-- __Online School Website Design__ — Figma design with user flows, popups, and interactive prototyping for an online school.  
-  [Show more](https://www.figma.com/design/zZ6Ledwrlq9HBou6d3gua1/Kulish-K3242-labs?node-id=0-1&t=WsIVRAb02bpd3c4R-1)
-
-- __Hollow Knight-Style Game__ — 2D action platformer built with pygame and inspired by Hollow Knight.  
-  [Show more](https://github.com/k-kulich/pygame-project.git)
+**Avito Parser Bot** — Freelance bot for parsing Avito without the official API.
+Playwright + PostgreSQL; results delivered as structured exports.
 
 ## Soft Skills
 
